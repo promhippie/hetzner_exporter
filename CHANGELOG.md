@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.21.1](https://github.com/promhippie/hetzner_exporter/compare/v2.21.0...v2.21.1) (2026-11-30)
+
+### Bugfixes
+
+* **build:** pass GOARM for arm/v6 and arm/v7 docker builds ([7593c73](https://github.com/promhippie/hetzner_exporter/commit/7593c73b8993a00c7170ada265206fd3f5854e52))
+
 ## [2.21.0](https://github.com/promhippie/hetzner_exporter/compare/v2.20.4...v2.21.0) (2026-11-23)
 
 ### Features
