@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.22.0](https://github.com/promhippie/hetzner_exporter/compare/v2.21.1...v2.22.0) (2026-12-07)
+
+### Features
+
+* **minor:** update alpine docker tag to v3.25 ([aff9b22](https://github.com/promhippie/hetzner_exporter/commit/aff9b223afe889114d1ad52f9cce8540f101e793))
+
 ## [2.21.1](https://github.com/promhippie/hetzner_exporter/compare/v2.21.0...v2.21.1) (2026-11-30)
 
 ### Bugfixes
