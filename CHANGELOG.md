@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.24.0](https://github.com/promhippie/hetzner_exporter/compare/v2.23.0...v2.24.0) (2026-12-21)
+
+### Features
+
+* **minor:** update module github.com/urfave/cli/v3 to v3.16.0 ([#529](https://github.com/promhippie/hetzner_exporter/issues/529)) ([c0ef2f2](https://github.com/promhippie/hetzner_exporter/commit/c0ef2f2e89bc213cf0ae1b7f697b580d1be433ad))
+
+### Bugfixes
+
+* **deps:** update docker digests ([#523](https://github.com/promhippie/hetzner_exporter/issues/523)) ([78af65f](https://github.com/promhippie/hetzner_exporter/commit/78af65fa95dd9d3ff64803026677b55c219f791a))
+* **deps:** update golang:1.27.5-alpine docker digest to 5f45016 ([#524](https://github.com/promhippie/hetzner_exporter/issues/524)) ([90f70d1](https://github.com/promhippie/hetzner_exporter/commit/90f70d18cd1299b15e4931815713c679a2829988))
+* **deps:** update golang:1.27.5-alpine docker digest to 8a75a68 ([#527](https://github.com/promhippie/hetzner_exporter/issues/527)) ([b042685](https://github.com/promhippie/hetzner_exporter/commit/b042685c6c463f5a9805b091d5a60dbcd24c1595))
+
 ## [2.23.0](https://github.com/promhippie/hetzner_exporter/compare/v2.22.0...v2.23.0) (2026-12-15)
 
 ### Features
