@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.25.0](https://github.com/promhippie/hetzner_exporter/compare/v2.24.0...v2.25.0) (2026-12-28)
+
+### Features
+
+* **minor:** update module github.com/urfave/cli/v3 to v3.17.1 ([#540](https://github.com/promhippie/hetzner_exporter/issues/540)) ([0076dcb](https://github.com/promhippie/hetzner_exporter/commit/0076dcbdfb1feea5ba6f33c2e2b9313a2dbfa715))
+
+### Bugfixes
+
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.1 ([#532](https://github.com/promhippie/hetzner_exporter/issues/532)) ([8b145c8](https://github.com/promhippie/hetzner_exporter/commit/8b145c8a9d0571e56153efbb97213ee022b73903))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.2 ([#536](https://github.com/promhippie/hetzner_exporter/issues/536)) ([e68852d](https://github.com/promhippie/hetzner_exporter/commit/e68852d42cd04bc8aef0ac7674e8c4c983d309a4))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.3 ([#538](https://github.com/promhippie/hetzner_exporter/issues/538)) ([cf1a41a](https://github.com/promhippie/hetzner_exporter/commit/cf1a41a43c17cdfddb1aa215a9fd0b84cbb740d7))
+
 ## [2.24.0](https://github.com/promhippie/hetzner_exporter/compare/v2.23.0...v2.24.0) (2026-12-21)
 
 ### Features
